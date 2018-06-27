@@ -10,3 +10,4 @@
 * Current Information
 * Error Codes
 * Data
+* Signals
